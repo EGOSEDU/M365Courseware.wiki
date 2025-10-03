@@ -36,6 +36,7 @@
 
 <img src="/EGOSEDU/M365Courseware/blob/main/onenote.svg" width="80" align="right">
 <br/>
+
 # OneNote
 [Grundlagen](OneNote-GL-DE)
 [Introduzione](OneNote-GL-IT)
@@ -44,6 +45,7 @@
 <img src="/EGOSEDU/M365Courseware/blob/main/m365-loop.svg" width="80" align="right">
 # Loop
 <br/>
+
 [Grundlagen](Loop-GL-DE)
 [Introduzione](Loop-GL-IT)
 [Introduction](Loop-GL-EN)
