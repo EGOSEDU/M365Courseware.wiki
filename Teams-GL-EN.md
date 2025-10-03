@@ -1,5 +1,5 @@
 # Microsoft Teams - English
-# Nachrichten und Chat
+# Messages and chat
 [Chat with others in Microsoft Teams](https://support.microsoft.com/en-us/office/chat-with-others-in-microsoft-teams-0c71b32b-c050-4930-a887-5afbe742b3d8)\
 [Send and read messages in Microsoft Teams](https://support.microsoft.com/en-us/office/send-and-read-messages-in-microsoft-teams-b29e60ec-76af-4d97-8c3c-a4e36f2b64aa)\
 [Send a file, picture, or link in Microsoft Teams](https://support.microsoft.com/en-us/office/send-a-file-picture-or-link-in-microsoft-teams-0e930dcd-46fd-42c3-8d7d-15af4f9bcfca)\
@@ -23,13 +23,13 @@
 [Use editor text predictions to type faster in Microsoft Teams](https://support.microsoft.com/en-us/office/use-editor-text-predictions-to-type-faster-in-microsoft-teams-e5534601-380a-4b8a-ad95-ea2a21b10b75)\
 [Schedule chat messages in Microsoft Teams](https://support.microsoft.com/en-us/office/schedule-chat-messages-in-microsoft-teams-2fc5ea77-7bb4-4511-8f59-e62bac1c0f6a)\
 
-# Intern und extern zusammenarbeiten
+# Collaborate internal and with external users
 [Accept or block chat requests from people inside your organization in Microsoft Teams](https://support.microsoft.com/en-us/office/accept-or-block-chat-requests-from-people-inside-your-organization-in-microsoft-teams-69faae57-c112-47cc-9b37-38d87d8a4f0f)\
 [Add or invite people outside your org to a chat in Microsoft Teams](https://support.microsoft.com/en-us/office/add-or-invite-people-outside-your-org-to-a-chat-in-microsoft-teams-6897ab47-9f60-4db6-8b95-18599714fe57)\
 [Accept, block, or delete chat or meeting requests from people outside your organization in Microsoft Teams.](https://support.microsoft.com/en-us/office/accept-block-or-delete-chat-or-meeting-requests-from-people-outside-your-organization-in-microsoft-teams-4b5b917d-895a-4379-a204-a111b2e24f41)\
 [Block or unblock people outside your org in Microsoft Teams](https://support.microsoft.com/en-us/office/block-or-unblock-people-outside-your-org-in-microsoft-teams-5b590992-c938-4ed9-933b-37ee1fb84d32)\
 
-# Nachrichten organisieren
+# Organizing Messages
 [Edit or delete a sent message in Microsoft Teams](https://support.microsoft.com/en-us/office/edit-or-delete-a-sent-message-in-microsoft-teams-5f1fe604-a900-4a07-b8b7-8cf70ed6b263)\
 [Save a chat or channel message in Microsoft Teams](https://support.microsoft.com/en-us/office/save-a-chat-or-channel-message-in-microsoft-teams-7c724645-3842-4091-83f5-b3c891328722)\
 [Hide a chat, remove chat history or leave a chat thread in Microsoft Teams](https://support.microsoft.com/en-us/office/hide-a-chat-remove-chat-history-or-leave-a-chat-thread-in-microsoft-teams-6d2358d2-8d5b-48d3-b529-c685574f579d)\
@@ -41,30 +41,30 @@
 [Search for messages and more in Microsoft Teams](https://support.microsoft.com/en-us/office/search-for-messages-and-more-in-microsoft-teams-4a351520-33f4-42ab-a5ee-5fc0ab88b263)\
 [Translate a message in Microsoft Teams](https://support.microsoft.com/en-us/office/translate-a-message-in-microsoft-teams-d8926ce9-d6a6-47df-a416-f1adb62d3194)\
 
-# Gruppen Chats
+# Group-Chats
 [Leave or remove someone from a group chat in Microsoft Teams](https://support.microsoft.com/en-us/office/leave-or-remove-someone-from-a-group-chat-in-microsoft-teams-7db55a67-0ba4-4409-a399-5ed502a1d094)\
 [Personalize your group chat image in Microsoft Teams](https://support.microsoft.com/en-us/office/personalize-your-group-chat-image-in-microsoft-teams-88271be3-dce7-4f57-b25b-7cb612f4c49c)\
 [Chat with members from your distribution lists, M365 groups, or mail-security groups in Microsoft Teams](https://support.microsoft.com/en-us/office/chat-with-members-from-your-distribution-lists-m365-groups-or-mail-security-groups-in-microsoft-teams-aa6f18a4-a211-49ed-b87f-ec52eb52a87f)\
 [Share a link to a specific message](https://support.microsoft.com/en-us/office/share-a-link-to-a-specific-message-3cd266f6-56aa-4cd0-905e-8d4eee293aea)\
 
-# Benachrichtigungen
+# Notifications
 [Manage notifications in Microsoft Teams](https://support.microsoft.com/en-us/office/manage-notifications-in-microsoft-teams-1cc31834-5fe5-412b-8edb-43fecc78413d)\
 [Explore the Activity feed in Microsoft Teams](https://support.microsoft.com/en-us/office/explore-the-activity-feed-in-microsoft-teams-91c635a1-644a-4c60-9c98-233db3e13a56)\
 [Catch up with and manage badge count activity in Microsoft Teams](https://support.microsoft.com/en-us/office/catch-up-with-and-manage-badge-count-activity-in-microsoft-teams-d55a5249-8f72-4f99-9d2a-04fe4b9d68ce)\
 [Change how often you receive missed activity emails in Microsoft Teams](https://support.microsoft.com/en-us/office/change-how-often-you-receive-missed-activity-emails-in-microsoft-teams-f10949b2-f51e-40d0-8b6e-2d7c84c2c60f)\
 
-# Einstellungen
+# Settings
 [Change your profile picture in Microsoft Teams](https://support.microsoft.com/en-us/office/change-your-profile-picture-in-microsoft-teams-7a711943-9248-420e-b814-c071aa8d9b9c)\
 [Record and display your name pronunciation on your profile card](https://support.microsoft.com/en-us/office/record-and-display-your-name-pronunciation-on-your-profile-card-8553d377-d0ca-40d4-8281-425dabcf55e2)\
 [Manage your device settings in Microsoft Teams](https://support.microsoft.com/en-us/office/manage-your-device-settings-in-microsoft-teams-6245254d-1d1f-4c71-9286-67f053acb49f)\
 [Change settings in Microsoft Teams](https://support.microsoft.com/en-us/office/change-settings-in-microsoft-teams-b506e8f1-1a96-4cf1-8c6b-b6ed4f424bc7)\
 
-# Teams erstellen
+# Create teams
 [Create a team from scratch in Microsoft Teams](https://support.microsoft.com/en-us/office/create-a-team-from-scratch-in-microsoft-teams-174adf5f-846b-4780-b765-de1a0a737e2b)\
 [Create a team from an existing team or group in Microsoft Teams](https://support.microsoft.com/en-us/office/create-a-team-from-an-existing-team-or-group-in-microsoft-teams-f41a759b-3101-4af6-93bd-6aba0e5d7635)\
 [Create a team from a template in Microsoft Teams](https://support.microsoft.com/en-us/office/create-a-team-from-a-template-in-microsoft-teams-a90c30f3-9940-4897-ab5b-988e69e4cd9c)\
 
-# Teams verwalten
+# Manage Teams
 [Manage team settings and permissions in Microsoft Teams](https://support.microsoft.com/en-us/office/manage-team-settings-and-permissions-in-microsoft-teams-ce053b04-1b8e-4796-baa8-90dc427b3acc)\
 [Team owner, member, and guest capabilities in Microsoft Teams](https://support.microsoft.com/en-us/office/team-owner-member-and-guest-capabilities-in-microsoft-teams-d03fdf5b-1a6e-48e4-8e07-b13e1350ec7b)\
 [Add members to a team in Microsoft Teams](https://support.microsoft.com/en-us/office/add-members-to-a-team-in-microsoft-teams-aff2249d-b456-4bc3-81e7-52327b6b38e9)\
@@ -79,12 +79,12 @@
 [Accept or deny requests to join a team in Microsoft Teams](https://support.microsoft.com/en-us/office/accept-or-deny-requests-to-join-a-team-in-microsoft-teams-94d538c6-e3c8-4471-9780-05c9c5282024)\
 [View analytics for your teams in Microsoft Teams](https://support.microsoft.com/en-us/office/view-analytics-for-your-teams-in-microsoft-teams-5b8ad4b1-af34-4217-aff4-cd11a820b56b)\
 
-# Einem Team beitreten
+# Joining a team
 [Find and join a team in Microsoft Teams](https://support.microsoft.com/en-us/office/find-and-join-a-team-in-microsoft-teams-9f284981-39a1-486d-b43d-ab2dcc4c1e0f)\
 [Use a link or code to join a team in Microsoft Teams](https://support.microsoft.com/en-us/office/use-a-link-or-code-to-join-a-team-in-microsoft-teams-c957af50-df15-46e3-b5c4-067547b64548)\
 [Create a link or a code for joining a team in Microsoft Teams](https://support.microsoft.com/en-us/office/create-a-link-or-a-code-for-joining-a-team-in-microsoft-teams-11b0de3b-9288-4cb4-bc49-795e7028296f)\
 
-# KanÃ¤le erstellen
+# Create channels
 [Create a standard, private, or shared channel in Microsoft Teams](https://support.microsoft.com/en-us/office/create-a-standard-private-or-shared-channel-in-microsoft-teams-fda0b75e-5b90-4fb8-8857-7e102b014525)\
 [Create a standard, private, or shared channel in Microsoft Teams](https://support.microsoft.com/en-us/office/create-a-standard-private-or-shared-channel-in-microsoft-teams-fda0b75e-5b90-4fb8-8857-7e102b014525)\
 [Standard, private, or shared channels in Microsoft Teams](https://support.microsoft.com/en-us/office/standard-private-or-shared-channels-in-microsoft-teams-de3e20b0-7494-439c-b7e5-75899ebe6a0e)\
@@ -98,14 +98,14 @@
 [View other people's work location](https://support.microsoft.com/en-us/office/view-other-people-s-work-location-cb0eb338-2f47-449a-a062-a62292f1dcc6)\
 [Set your work hours and location in Outlook](https://support.microsoft.com/en-us/office/set-your-work-hours-and-location-in-outlook-af2fddf9-249e-4710-9c95-5911edfd76f6)\
 
-# Anpassen
+# Customize
 [Change the spacing of your chat messages in Microsoft Teams](https://support.microsoft.com/en-us/office/change-the-spacing-of-your-chat-messages-in-microsoft-teams-3a4eb5cb-0748-47c8-925a-3809f69952cd)\
 [Preview messages in Microsoft Teams](https://support.microsoft.com/en-us/office/preview-messages-in-microsoft-teams-dadbcb44-b82a-48af-9665-1320893dbfff)\
 [Show chat info in Microsoft Teams](https://support.microsoft.com/en-us/office/show-chat-info-in-microsoft-teams-64f8a958-8c34-4ec3-8637-90c17d7b715f)\
 [Manage chats with the Teams mobile app](https://support.microsoft.com/en-us/office/manage-chats-with-the-teams-mobile-app-d84baf4c-6d76-4628-ac39-e97bae9a28a8)\
 [Share to Outlook from Microsoft Teams](https://support.microsoft.com/en-us/office/share-to-outlook-from-microsoft-teams-f9dabbe9-9e9b-4e35-99dd-2eeeb67c4f6d)\
 
-# Tipps und Tricks
+# Tips and tricks
 [Use commands in Microsoft Teams](https://support.microsoft.com/en-us/office/use-commands-in-microsoft-teams-88f61508-284d-417f-a53d-9e082164050b)\
 [Send Praise to people in Microsoft Teams](https://support.microsoft.com/en-us/office/send-praise-to-people-in-microsoft-teams-50f26b47-565f-40fe-8642-5ca2a5ed261e)\
 [Use code blocks in Microsoft Teams](https://support.microsoft.com/en-us/office/use-code-blocks-in-microsoft-teams-3b8f43ee-86bd-479b-8ad6-6f52661b21e3)\
