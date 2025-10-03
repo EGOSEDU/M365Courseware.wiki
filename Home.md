@@ -1,5 +1,6 @@
 # Microsoft 365
 <img src="/EGOSEDU/M365Courseware/blob/main/m365.svg" width="150" align="right">
+
 [Grundlagen](M365-GL-DE)
 [Introduzione](M365-GL-IT)
 [Introduction](M365-GL-EN)
