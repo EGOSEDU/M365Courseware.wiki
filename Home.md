@@ -1,3 +1,8 @@
+# Microsoft 365
+[Grundlagen](M365-GL-DE)
+[Introduzione](M365-GL-IT)
+[Introduction](M365-GL-EN)
+
 # Teams
 [Grundlagen](Teams-GL-DE)
 [Introduzione](Teams-GL-IT)
