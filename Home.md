@@ -16,6 +16,7 @@
 
 <img src="/EGOSEDU/M365Courseware/blob/main/m365-planner.svg" width="80" align="right">
 <br/>
+
 # Planner
 [Grundlagen](Planner-GL-DE)
 [Introduzione](Planner-GL-IT)
