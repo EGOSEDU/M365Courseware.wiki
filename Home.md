@@ -43,9 +43,9 @@
 [Introduction](OneNote-GL-EN)
 
 <img src="/EGOSEDU/M365Courseware/blob/main/m365-loop.svg" width="80" align="right">
-# Loop
 <br/>
 
+# Loop
 [Grundlagen](Loop-GL-DE)
 [Introduzione](Loop-GL-IT)
 [Introduction](Loop-GL-EN)
