@@ -86,8 +86,50 @@
 
 # KanÃ¤le erstellen
 [Creare un canale standard, privato o condiviso in Microsoft Teams](https://support.microsoft.com/it-it/office/create-a-standard-private-or-shared-channel-in-microsoft-teams-fda0b75e-5b90-4fb8-8857-7e102b014525)\
-[Creare un canale standard, privato o condiviso in Microsoft Teams](https://support.microsoft.com/it-it/office/create-a-standard-private-or-shared-channel-in-microsoft-teams-fda0b75e-5b90-4fb8-8857-7e102b014525)\
 [canali Standard, privati o condivisi in Microsoft Teams](https://support.microsoft.com/it-it/office/standard-private-or-shared-channels-in-microsoft-teams-de3e20b0-7494-439c-b7e5-75899ebe6a0e)\
+[Scegliere il layout del canale in Microsoft Teams](https://support.microsoft.com/it-it/office/choose-your-channel-layout-in-microsoft-teams-9ee3c43f-8bbc-4fe2-89f3-88d618e8296c)\
+
+# KanÃ¤le verwalten
+[Mostrare le informazioni sul canale in Microsoft Teams](https://support.microsoft.com/it-it/office/show-channel-info-in-microsoft-teams-61c3319d-a2c0-4b60-99b9-3226b9e248f9)\
+[Condividere un canale con persone in Microsoft Teams](https://support.microsoft.com/it-it/office/share-a-channel-with-people-in-microsoft-teams-5f60de2d-0080-4e55-b26f-33a9dafa120e)\
+[Condividere un canale con un team in Microsoft Teams](https://support.microsoft.com/it-it/office/share-a-channel-with-a-team-in-microsoft-teams-b2e89992-2708-4583-b11e-bbb6edb4f1c3)\
+[Proprietario del canale condiviso e ruoli di membro in Microsoft Teams](https://support.microsoft.com/it-it/office/shared-channel-owner-and-member-roles-in-microsoft-teams-75b379f4-8e9c-4202-acf1-6ffc3878a2d7)\
+[Gestire canali condivisi in Microsoft Teams](https://support.microsoft.com/it-it/office/manage-shared-channels-in-microsoft-teams-fdef17da-f892-4707-874f-33b756d368b4)\
+[Archiviare o ripristinare un canale](https://support.microsoft.com/it-it/office/archive-or-restore-a-channel-53c46491-a265-4391-a2a7-001c5026c9e5)\
+[Modificare un canale in Microsoft Teams](https://support.microsoft.com/it-it/office/edit-a-channel-in-microsoft-teams-3497a0d0-5cae-44be-8a57-0d75b48da859)\
+[Gestire le notifiche dei canali in Microsoft Teams](https://support.microsoft.com/it-it/office/manage-channel-notifications-in-microsoft-teams-a182d915-7bdb-4855-b8ac-ab8487e418d7)\
+[Eliminare un canale in Microsoft Teams](https://support.microsoft.com/it-it/office/delete-a-channel-in-microsoft-teams-973f9014-53db-4165-8ab4-365021fe36b7)\
+[Impostare le autorizzazioni guest per i canali in Microsoft Teams](https://support.microsoft.com/it-it/office/set-guest-permissions-for-channels-in-microsoft-teams-4756c468-2746-4bfd-a582-736d55fcc169)\
+[Modificare i ruoli e le impostazioni del moderatore in un canale in Microsoft Teams](https://support.microsoft.com/it-it/office/change-moderator-roles-and-settings-in-a-channel-in-microsoft-teams-6ac54758-3440-4f6a-9bd5-cebf97cb7ea6)\
+
+# In KanÃ¤len mitarbeiten
+[Riunioni di canale in Microsoft Teams](https://support.microsoft.com/it-it/office/channel-meetings-in-microsoft-teams-340ca1e7-8e0c-4de4-ab9c-c34a345fec00)\
+[Inviare un messaggio a un canale in Microsoft Teams](https://support.microsoft.com/it-it/office/send-a-message-to-a-channel-in-microsoft-teams-5c8131ce-eaad-4798-bc73-e33f4652a9c4)\
+[Inviare un annuncio a un canale in Microsoft Teams](https://support.microsoft.com/it-it/office/send-an-announcement-to-a-channel-in-microsoft-teams-8f244ea6-235a-4dcc-9143-9c5b801b4992)\
+[Inviare un messaggio di posta elettronica a un canale in Microsoft Teams](https://support.microsoft.com/it-it/office/send-an-email-to-a-channel-in-microsoft-teams-d91db004-d9d7-4a47-82e6-fb1b16dfd51e)\
+[Inviare un componente Loop in un canale](https://support.microsoft.com/it-it/office/send-a-loop-component-in-a-channel-de98aa0a-277e-4cb4-8a4f-b93b6c80fcab)\
+[Pianificare messaggi di canale in Microsoft Teams](https://support.microsoft.com/it-it/office/schedule-channel-messages-in-microsoft-teams-d89293e0-f9c9-4060-a511-2e8d705ed41f)\
+[Seguire i thread in Microsoft Teams](https://support.microsoft.com/it-it/office/follow-threads-in-microsoft-teams-99e0d295-ea4a-4570-a547-97c694ad522e)\
+[Partecipare a un canale condiviso in Microsoft Teams](https://support.microsoft.com/it-it/office/join-a-shared-channel-in-microsoft-teams-8b6c4b7f-87a2-4798-bbfd-183943018b00)\
+[Pubblicare una conversazione tra canali in Microsoft Teams](https://support.microsoft.com/it-it/office/cross-post-a-channel-conversation-in-microsoft-teams-9c1252a3-67ef-498e-a7c1-dd7147b3d295)\
+[Condividere in Outlook da Microsoft Teams](https://support.microsoft.com/it-it/office/share-to-outlook-from-microsoft-teams-f9dabbe9-9e9b-4e35-99dd-2eeeb67c4f6d)\
+[Condividere un messaggio di posta elettronica in Microsoft Teams da Outlook](https://support.microsoft.com/it-it/office/share-an-email-to-microsoft-teams-from-outlook-108fc274-1e64-4ea1-90bb-51c6c7f267e3)\
+[Rispondere ai messaggi di posta elettronica delle attività perse da Outlook in Microsoft Teams](https://support.microsoft.com/it-it/office/reply-to-missed-activity-emails-from-outlook-in-microsoft-teams-bc0cf587-db26-4946-aac7-8eebd84f1381)\
+
+# Teams und KanÃ¤le organisieren
+[Visualizzare le schede del canale in Microsoft Teams](https://support.microsoft.com/it-it/office/view-channel-cards-in-microsoft-teams-7c9d7ca2-5936-4ccc-9c15-866fdd98e3a5)\
+[Scegliere i canali da visualizzare in Microsoft Teams](https://support.microsoft.com/it-it/office/choose-channels-to-display-in-microsoft-teams-29b9b9a1-e7f4-4ab3-a118-f5ab183fc69c)\
+[Mostrare, nascondere o aggiungere un canale ai Preferiti in Microsoft Teams](https://support.microsoft.com/it-it/office/show-hide-or-favorite-a-channel-in-microsoft-teams-91a37043-acea-49b0-9dfc-aec37b2e92b8)\
+[Riordinare l'elenco dei team in Microsoft Teams](https://support.microsoft.com/it-it/office/reorder-the-teams-list-in-microsoft-teams-afe19b9e-b6e8-4a6b-8627-dddb4f774b65)\
+[Riordinare l'elenco chat e canali in Microsoft Teams](https://support.microsoft.com/it-it/office/reorder-the-chat-and-channels-list-in-microsoft-teams-964d8358-53c3-4200-8cb1-5e9c5091031e)\
+[Aggiorna i messaggi del canale in Microsoft Teams](https://support.microsoft.com/it-it/office/catch-up-on-channel-messages-in-microsoft-teams-56cae2de-69c0-445e-ae7f-7d8f5d205857)\
+[Personalizzare le notifiche dei canali in Microsoft Teams](https://support.microsoft.com/it-it/office/customize-channel-notifications-in-microsoft-teams-c72b8c07-37e1-4a0b-82c9-fdfda04f15b2)\
+
+# Tipps fÃ¼r KanÃ¤le und Teams
+[La nuova esperienza di chat e canali in Microsoft Teams](https://support.microsoft.com/it-it/office/the-new-chat-and-channels-experience-in-microsoft-teams-c6f38016-d59c-4226-b0f3-caef4e60f91e)\
+[Introduzione a Teams Discover Feed](https://support.microsoft.com/it-it/office/first-things-to-know-about-teams-discover-feed-054aa1ca-20ec-4db5-8aa2-dbcd0d17a76b)\
+[Guest e canali condivisi in Microsoft Teams](https://support.microsoft.com/it-it/office/guests-and-shared-channels-in-microsoft-teams-612de4ce-e7a3-4579-b086-bb8ff9f2d11e)\
+[Esplorare le conversazioni con la tastiera in Microsoft Teams](https://support.microsoft.com/it-it/office/navigate-conversations-with-the-keyboard-in-microsoft-teams-2c0348da-81e0-4298-8597-846b6647a8a3)\
 
 # Status
 [Modificare lo stato in Microsoft Teams](https://support.microsoft.com/it-it/office/change-your-status-in-microsoft-teams-ce36ed14-6bc9-4775-a33e-6629ba4ff78e)\
@@ -97,6 +139,64 @@
 [Impostare la posizione di lavoro in Microsoft Teams](https://support.microsoft.com/it-it/office/set-your-work-location-in-microsoft-teams-6c14a0f5-3cd6-427d-b1d2-aa0365aebf88)\
 [Visualizzare il luogo di lavoro di altre persone](https://support.microsoft.com/it-it/office/view-other-people-s-work-location-cb0eb338-2f47-449a-a062-a62292f1dcc6)\
 [Impostare l'orario di lavoro e la posizione in Outlook](https://support.microsoft.com/it-it/office/set-your-work-hours-and-location-in-outlook-af2fddf9-249e-4710-9c95-5911edfd76f6)\
+
+# Meetings
+[Partecipare a una riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/join-a-meeting-in-microsoft-teams-1613bb53-f3fa-431e-85a9-d6a91e3468c9)\
+[Partecipare a una riunione senza un account in Microsoft Teams](https://support.microsoft.com/it-it/office/join-a-meeting-without-an-account-in-microsoft-teams-c6efc38f-4e03-4e79-b28f-e65a4c039508)\
+[Partecipare a una riunione o a un evento di Microsoft Teams all'esterno dell'organizzazione](https://support.microsoft.com/it-it/office/join-a-microsoft-teams-meeting-or-event-outside-your-org-ead3b35f-2f34-40c1-be2c-e0b2dbc2c93d)\
+[Partecipare a una riunione di Microsoft Teams su un secondo dispositivo](https://support.microsoft.com/it-it/office/join-a-microsoft-teams-meeting-on-a-second-device-c28e7407-183b-46ea-ab17-2212700e5f41)\
+[Partecipare a una riunione come partecipante di sola visualizzazione in Microsoft Teams](https://support.microsoft.com/it-it/office/join-a-meeting-as-a-view-only-attendee-in-microsoft-teams-3639f64d-e017-4ead-a4c1-e9b6785fd915)\
+
+# Meetings planen
+[Pianificare una riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/schedule-a-meeting-in-microsoft-teams-943507a9-8583-4c58-b5d2-8ec8265e04e5)\
+[Pianificare una riunione di Microsoft Teams da Outlook](https://support.microsoft.com/it-it/office/schedule-a-microsoft-teams-meeting-from-outlook-883cc15c-580f-441a-92ea-0992c00a9b0f)\
+[Avviare una riunione immediata in Microsoft Teams](https://support.microsoft.com/it-it/office/start-an-instant-meeting-in-microsoft-teams-ff95e53f-8231-4739-87fa-00b9723f4ef5)\
+[Invitare persone a una riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/invite-people-to-a-meeting-in-microsoft-teams-4bc5981c-446e-4e93-866a-d757466b556a)\
+[Ruoli nelle riunioni di Microsoft Teams](https://support.microsoft.com/it-it/office/roles-in-microsoft-teams-meetings-c16fa7d0-1666-4dde-8686-0a0bfe16e019)\
+[Aggiungere co-organizzatori a una riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/add-co-organizers-to-a-meeting-in-microsoft-teams-0de2c31c-8207-47ff-ae2a-fc1792d466e2)\
+[Nascondere i nomi dei partecipanti nelle riunioni e nei webinar di Microsoft Teams](https://support.microsoft.com/it-it/office/hide-attendee-names-in-microsoft-teams-meetings-and-webinars-00389c74-ee61-48b5-bad8-8295600085ed)\
+[Bloccare una riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/lock-a-meeting-in-microsoft-teams-62b7869c-dfb8-4be5-a3b4-0728bd0de621)\
+[Terminare una riunione per tutti i partecipanti a Microsoft Teams](https://support.microsoft.com/it-it/office/end-a-meeting-for-everyone-in-attendance-in-microsoft-teams-5051fa72-8470-4a38-99e4-014535208971)\
+
+# An Meetings teilnehmen
+[Usare i controlli riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/use-meeting-controls-in-microsoft-teams-ee1134a2-c74d-41ef-be98-e979d6167915)\
+[Chat nelle riunioni di Microsoft Teams](https://support.microsoft.com/it-it/office/chat-in-microsoft-teams-meetings-64e2cb91-8a11-4781-94ea-fbb23f2b922f)\
+[Presentare contenuti nelle riunioni di Microsoft Teams](https://support.microsoft.com/it-it/office/present-content-in-microsoft-teams-meetings-fcc2bf59-aecd-4481-8f99-ce55dd836ce8)\
+[Modalità relatore in Microsoft Teams](https://support.microsoft.com/it-it/office/presenter-modes-in-microsoft-teams-a3599bcb-bb35-4e9c-8dbb-72775eb91e04)\
+[Condividere diapositive nelle riunioni di Microsoft Teams con PowerPoint Live](https://support.microsoft.com/it-it/office/share-slides-in-microsoft-teams-meetings-with-powerpoint-live-fc5a5394-2159-419c-bc59-1f64c1f4e470)\
+[Uso dei video in Microsoft Teams](https://support.microsoft.com/it-it/office/use-video-in-microsoft-teams-3647fc29-7b92-4c26-8c2d-8a596904cdae)\
+[Multitasking durante una riunione di Microsoft Teams](https://support.microsoft.com/it-it/office/multitask-during-a-microsoft-teams-meeting-01835df8-c655-435e-9ad8-d756caa2ba07)\
+[Creare note riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/take-meeting-notes-in-microsoft-teams-3eadf032-0ef8-4d60-9e21-0691d317d103)\
+[Partecipare a un gruppo di lavoro in Microsoft Teams](https://support.microsoft.com/it-it/office/join-a-breakout-room-in-microsoft-teams-428e95a6-bd4d-49ba-bbeb-ed62098ee0f9)\
+
+# Meetings aufnehmen
+[Registrare una riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/record-a-meeting-in-microsoft-teams-34dfbe7f-b07d-4a27-b4c6-de62f1348c24)\
+[Riepilogo in Microsoft Teams](https://support.microsoft.com/it-it/office/recap-in-microsoft-teams-c2e3a0fe-504f-4b2c-bf85-504938f110ef)\
+[Riprodurre, condividere e scaricare la registrazione di una riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/play-share-and-download-a-meeting-recording-in-microsoft-teams-7d7e5dc5-9ae4-4b94-8589-27496037e8fa)\
+[Eliminare la registrazione di una riunione in Microsoft Teams](https://support.microsoft.com/it-it/office/delete-a-meeting-recording-in-microsoft-teams-b1ff8102-72da-4a6c-9979-d03a55d9b65d)\
+
+# Besondere Formen
+## Webinare
+[Introduzione ai webinar di Microsoft Teams](https://support.microsoft.com/it-it/office/get-started-with-microsoft-teams-webinars-42f3f874-22dc-4289-b53f-bbc1a69013e3)\
+## Town Hall
+[Inizia a usare l’assemblea generale in Microsoft Teams](https://support.microsoft.com/it-it/office/get-started-with-town-hall-in-microsoft-teams-33baf0c6-0283-4c15-9617-3013e8d4804f)\
+
+# Telefonie
+[Prime cose da sapere sulle chiamate in Microsoft Teams](https://support.microsoft.com/it-it/office/first-things-to-know-about-calls-in-microsoft-teams-2b883a81-dd15-41bd-a6ba-39deef141027)\
+[Informazioni sull'esperienza di chiamata in Microsoft Teams](https://support.microsoft.com/it-it/office/get-to-know-the-calling-experience-in-microsoft-teams-5c71cfd7-0553-4816-aa35-1fdae1ba2365)\
+[Avviare una chiamata da una chat in Microsoft Teams](https://support.microsoft.com/it-it/office/start-a-call-from-a-chat-in-microsoft-teams-f5138c9d-df4c-43d8-9cf6-53400c1a7798)\
+[Usare la tastiera del telefono per effettuare una chiamata in Microsoft Teams](https://support.microsoft.com/it-it/office/use-the-dial-pad-to-make-a-call-in-microsoft-teams-20d24ace-2851-4c29-8441-30dd2a5cf078)\
+[Rispondere a una chiamata in Microsoft Teams](https://support.microsoft.com/it-it/office/answer-a-call-in-microsoft-teams-780c6946-2061-4efc-82c3-336aabfc7da0)\
+[Aggiungere qualcuno a una chiamata in Microsoft Teams](https://support.microsoft.com/it-it/office/add-someone-to-a-call-in-microsoft-teams-267fb0c9-275a-4047-8412-7b2654dc29c3)\
+[Effettuare più chiamate contemporaneamente in Microsoft Teams](https://support.microsoft.com/it-it/office/make-multiple-calls-at-the-same-time-in-microsoft-teams-f925b2ad-6a9c-4f3b-a305-37e1494f30a5)\
+[Mettere una chiamata in attesa in Microsoft Teams](https://support.microsoft.com/it-it/office/put-a-call-on-hold-in-microsoft-teams-c824515c-77d9-46d1-bd0e-5d760c69f517)\
+[Trasferire una chiamata in Microsoft Teams](https://support.microsoft.com/it-it/office/transfer-a-call-in-microsoft-teams-b7f40f14-e083-46b9-b739-68038c8f73a0)\
+[Partecipare a una chiamata di Microsoft Teams su un secondo dispositivo](https://support.microsoft.com/it-it/office/join-a-microsoft-teams-call-on-a-second-device-42ceae44-a470-4c93-9496-f1905c000d82)\
+
+# Anrufe verwalten
+[Gestire la coda delle chiamate e le impostazioni dell'operatore automatico in Microsoft Teams](https://support.microsoft.com/it-it/office/manage-your-call-queue-and-auto-attendant-settings-in-microsoft-teams-52c741c6-8577-4faf-aa5a-c7853e0ab8f8)\
+[Controllare la segreteria telefonica in Microsoft Teams](https://support.microsoft.com/it-it/office/check-your-voicemail-in-microsoft-teams-f8d568ce-7329-4fe2-a6a2-325ec2e2b419)\
+[Condividere una linea telefonica con un delegato in Microsoft Teams](https://support.microsoft.com/it-it/office/share-a-phone-line-with-a-delegate-in-microsoft-teams-16307929-a51f-43fc-8323-3b1bf115e5a8)\
 
 # Anpassen
 [Modificare la spaziatura dei messaggi di chat in Microsoft Teams](https://support.microsoft.com/it-it/office/change-the-spacing-of-your-chat-messages-in-microsoft-teams-3a4eb5cb-0748-47c8-925a-3809f69952cd)\
