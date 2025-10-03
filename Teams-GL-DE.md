@@ -1,5 +1,4 @@
 # Microsoft Teams - Deutsch
-# teams-links-de-de
 # Nachrichten und Chat
 [Chatten mit anderen in Microsoft Teams](https://support.microsoft.com/de-de/office/chat-with-others-in-microsoft-teams-0c71b32b-c050-4930-a887-5afbe742b3d8)\
 [Senden und Lesen von Nachrichten in Microsoft Teams](https://support.microsoft.com/de-de/office/send-and-read-messages-in-microsoft-teams-b29e60ec-76af-4d97-8c3c-a4e36f2b64aa)\
