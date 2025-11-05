@@ -28,7 +28,7 @@
 [Copiare un modulo](https://support.microsoft.com/it-it/office/copy-a-form-4b91b775-b984-4afd-b5fe-6396c71d7697)\
 [Eliminare un modulo o recuperare un modulo eliminato](https://support.microsoft.com/it-it/office/delete-a-form-or-recover-a-deleted-form-2207e468-ce1b-4c4a-a256-caf631d87af0)\
 [Eliminare un'immagine](https://support.microsoft.com/it-it/office/delete-a-picture-fdcb1862-9909-44f9-99d8-1d1bf1ea1909)\
-[Formattare le domande del sondaggio o del test](https://support.microsoft.com/it-it/office/format-your-survey-or-quiz-questions-a21f907d-49ee-4691-a355-68f29d96bd0c)\
+[Formattare le domande del sondaggio o del test](https://support.microsoft.com/it-it/office/format-your-survey-or-quiz-questions-a21f907d-49ee-4691-a355-68f29d96bd0c)
 
 # Amministrare
 [Come verificare che il modulo e la cartella di lavoro siano sincronizzati](https://support.microsoft.com/it-it/office/how-to-ensure-your-form-and-workbook-are-in-sync-e7fd7e45-d63f-4b30-b2ed-76709fe35813)\
@@ -37,4 +37,4 @@
 [Stampare un modulo](https://support.microsoft.com/it-it/office/print-a-form-22100b98-ba3c-41c1-9513-f76caca664fc)\
 [Inviare un modulo in più lingue](https://support.microsoft.com/it-it/office/send-a-form-in-multiple-languages-e948a2ea-31c8-432f-91bf-67790e226706)\
 [Abbreviare l'URL dei sondaggi](https://support.microsoft.com/it-it/office/shorten-the-url-of-your-survey-87cbe494-6631-4dec-b5f2-420754bf432f)\
-[Usare la logica di diramazione in Microsoft Forms](https://support.microsoft.com/it-it/office/use-branching-logic-in-microsoft-forms-16634fda-eddb-44da-856d-6a8213f0d8bb)\
+[Usare la logica di diramazione in Microsoft Forms](https://support.microsoft.com/it-it/office/use-branching-logic-in-microsoft-forms-16634fda-eddb-44da-856d-6a8213f0d8bb)
