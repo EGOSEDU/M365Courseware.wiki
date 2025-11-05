@@ -22,7 +22,7 @@
 [Introduzione](Planner-GL-IT)
 [Introduction](Planner-GL-EN)
 
-<img src="/EGOSEDU/M365Courseware/blob/main/m365-onedrive.svg" width="80" align="right">
+<img src="/EGOSEDU/M365Courseware/blob/main/m365.svg" width="80" align="right">
 <br/>
 
 # Onedrive
