@@ -50,3 +50,13 @@
 [Grundlagen](Loop-GL-DE)
 [Introduzione](Loop-GL-IT)
 [Introduction](Loop-GL-EN)
+
+# Whiteboard
+[Grundlagen](Whiteboard-DE)
+[Introduzione](Whiteboard-IT)
+[Introduction](Whiteboard-EN)
+
+# Bookings
+[Grundlagen](Bookings-DE)
+[Introduzione](Bookings-IT)
+[Introduction](Bookings-EN)
