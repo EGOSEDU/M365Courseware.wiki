@@ -69,3 +69,11 @@
 [Grundlagen](Bookings-DE)
 [Introduzione](Bookings-IT)
 [Introduction](Bookings-EN)
+
+<img src="/EGOSEDU/M365Courseware/blob/main/m365-shifts.svg" width="80" align="right">
+<br/>
+
+# Shifts - Schichten
+[Grundlagen](Shifts-DE)
+[Introduzione](Shifts-IT)
+[Introduction](Shifts-EN)
