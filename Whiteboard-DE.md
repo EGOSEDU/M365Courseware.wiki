@@ -54,10 +54,10 @@
 [Verwenden von Maus, Tastatur und Stift in Whiteboard](https://support.microsoft.com/de-de/office/use-mouse-keyboard-and-pen-in-whiteboard-4aa554cc-cf79-45a7-9172-e29eba6e5c83)\
 [Whiteboard-Bereich "Erstellen"](https://support.microsoft.com/de-de/office/whiteboard-create-panel-3dd4a6f4-a8ea-4bea-9a1a-d89497ed2cc6)\
 [Whiteboard Kontextmenü](https://support.microsoft.com/de-de/office/whiteboard-context-menu-72dba47f-ded0-4b45-8fec-7c5e888eebc9)\
-[Whiteboard Menü "Einstellungen"](https://support.microsoft.com/de-de/office/whiteboard-settings-menu-f9c4e2c9-ff86-4ca5-b2c6-6d4175d709c8)\
+[Whiteboard Menü "Einstellungen"](https://support.microsoft.com/de-de/office/whiteboard-settings-menu-f9c4e2c9-ff86-4ca5-b2c6-6d4175d709c8)
 
 ## Whiteboard in Teams
 [Verwenden von Whiteboard in einer Teams-Besprechung](https://support.microsoft.com/de-de/office/use-whiteboard-in-a-teams-meeting-26f87802-b37f-4af0-806d-af79fbfb8ae6)\
 [Freigeben eines Whiteboards in Microsoft Teams](https://support.microsoft.com/de-de/office/share-a-whiteboard-in-microsoft-teams-c6b40ba4-52ff-408d-868e-6fc6ebccc5dc)\
 [Weiterarbeiten an einem Whiteboard nach einer Besprechung](https://support.microsoft.com/de-de/office/continue-working-on-a-whiteboard-after-a-meeting-5e0a4853-3a53-492b-97dd-c3e3ed0e7f09)\
-[Verwenden von Anmerkungen beim Freigeben ihres Bildschirms in Microsoft Teams](https://support.microsoft.com/de-de/office/use-annotation-while-sharing-your-screen-in-microsoft-teams-876ba527-7112-437e-b410-5aec7363c473)\
+[Verwenden von Anmerkungen beim Freigeben ihres Bildschirms in Microsoft Teams](https://support.microsoft.com/de-de/office/use-annotation-while-sharing-your-screen-in-microsoft-teams-876ba527-7112-437e-b410-5aec7363c473)
