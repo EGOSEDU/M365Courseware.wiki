@@ -1,4 +1,4 @@
-# Bookings - Detusch
+# Bookings - Deutsch
 
 ## Persönliche Bookings
 [Erstellen eines neuen Besprechungstyps in Bookings](https://learn.microsoft.com/de-de/microsoft-365/bookings/create-new-meeting-type?view=o365-worldwide)\
