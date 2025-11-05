@@ -54,7 +54,7 @@
 [Introduzione](Loop-GL-IT)
 [Introduction](Loop-GL-EN)
 
-<img src="/EGOSEDU/M365Courseware/blob/main/m365-whiteboard.svg" width="80" align="right">
+<img src="/EGOSEDU/M365Courseware/blob/main/m365.svg" width="80" align="right">
 <br/>
 
 # Whiteboard
@@ -62,7 +62,7 @@
 [Introduzione](Whiteboard-IT)
 [Introduction](Whiteboard-EN)
 
-<img src="/EGOSEDU/M365Courseware/blob/main/m365-bookings.svg" width="80" align="right">
+<img src="/EGOSEDU/M365Courseware/blob/main/m365.svg" width="80" align="right">
 <br/>
 
 # Bookings
@@ -70,7 +70,7 @@
 [Introduzione](Bookings-IT)
 [Introduction](Bookings-EN)
 
-<img src="/EGOSEDU/M365Courseware/blob/main/m365-shifts.svg" width="80" align="right">
+<img src="/EGOSEDU/M365Courseware/blob/main/m365.svg" width="80" align="right">
 <br/>
 
 # Shifts - Schichten
