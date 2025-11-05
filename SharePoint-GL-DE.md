@@ -7,7 +7,7 @@
 [Klassische und moderne SharePoint-Benutzeroberfläche](https://support.microsoft.com/de-de/office/sharepoint-classic-and-modern-experiences-5725c103-505d-4a6e-9350-300d3ec7d73f)\
 [Entdecken von Inhalten mit der SharePoint-Startseite](https://support.microsoft.com/de-de/office/discover-content-with-the-sharepoint-start-page-6b85097a-87e0-4611-a29a-dfd49b1a1220)\
 [Verschieben von Dokumenten und Dateien auf Ihre SharePoint-Website](https://support.microsoft.com/de-de/office/move-documents-and-files-to-your-sharepoint-site-2c055f9d-66ff-4d96-bd08-f897ffd455a9)\
-[Organize documents and sites in Microsoft 365](https://support.microsoft.com/de-de/office/organize-documents-and-sites-in-microsoft-365-1a36030f-3e54-4c43-8401-b7bcd0d1c16b)\
+[Organize documents and sites in Microsoft 365](https://support.microsoft.com/de-de/office/organize-documents-and-sites-in-microsoft-365-1a36030f-3e54-4c43-8401-b7bcd0d1c16b)
 
 # Listen
 [Was ist eine Liste in Microsoft 365?](https://support.microsoft.com/de-de/office/what-is-a-list-in-microsoft-365-93262a88-20ad-4edc-8410-b6909b2f59a5)\
