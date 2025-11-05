@@ -33,7 +33,7 @@
 [Kopieren und Verschieben Planner Aufgaben](https://support.microsoft.com/de-de/office/copy-and-move-planner-tasks-ad43a5d8-c1ad-42fd-b3da-fe97d72c8a1b)\
 [Hinzufügen einer Checkliste zu einer Aufgabe](https://support.microsoft.com/de-de/office/add-a-checklist-to-a-task-627482a7-3644-41b2-abe0-a2cd23a6a9e5)
 
-# Ãœberblick behalten
+# Den Überblick behalten
 [To Do im Vergleich zu Planner](https://support.microsoft.com/de-de/office/to-do-vs-planner-1044260a-3ac9-4006-aa27-f84476a03d23)\
 [Erstellen eines neuen Plans in derselben Gruppe](https://support.microsoft.com/de-de/office/create-a-new-plan-in-the-same-group-bb7b274b-2a8c-4139-a832-d6c010dda22b)\
 [Verwenden der Planungsansicht in Microsoft Planner](https://support.microsoft.com/de-de/office/use-schedule-view-in-microsoft-planner-1b46f8a4-a29a-4d18-8276-4e4d2af5a953)\
