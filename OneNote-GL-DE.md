@@ -14,7 +14,7 @@
 [Tastenkombinationen in OneNote](https://support.microsoft.com/de-de/office/keyboard-shortcuts-in-onenote-44b8b3f4-c274-4bcc-a089-e80fdcc87950)\
 [Erste Schritte mit Kurznotizen](https://support.microsoft.com/de-de/topic/get-started-with-sticky-notes-86b36182-fdf5-4f9b-af7a-2846f83263f5)
 
-# Take Notes
+## Erstellen von Notizen
 [Erstellen und Verwalten von schnellen Notizen](https://support.microsoft.com/de-de/office/create-quick-notes-0f126c7d-1e62-483a-b027-9c31c78dad99)\
 [Erstellen von handschriftlichen Notizen in OneNote](https://support.microsoft.com/de-de/office/take-handwritten-notes-in-onenote-0ec88c54-05f3-4cac-b452-9ee62cebbd4c)\
 [Aufzeichnen von Audio- oder Videonotizen](https://support.microsoft.com/de-de/office/record-audio-or-video-notes-b90fa4a2-253b-47ec-99bd-c9b368268465)\
@@ -22,7 +22,7 @@
 [Erstellen verknüpfter Notizen in OneNote](https://support.microsoft.com/de-de/office/take-linked-notes-in-onenote-8e9e53ce-b2f1-4c4c-9745-fff878eec0b7)\
 [Suchen von Notizen in OneNote](https://support.microsoft.com/de-de/office/search-notes-in-onenote-539c3b56-accb-4e16-834d-61a6252ad65b)
 
-# Format notes
+## Notizen formattieren
 [Formatieren von Notizen in OneNote](https://support.microsoft.com/de-de/office/format-notes-in-onenote-801b5fd4-b2e2-46f7-a682-e3dcf281cfcf)\
 [Erstellen oder Bearbeiten eines Links in OneNote](https://support.microsoft.com/de-de/office/create-or-edit-a-link-in-onenote-86f42c05-60c4-42db-abc8-7e1c76db12fd)\
 [Ändern der Standardschriftart in OneNote](https://support.microsoft.com/de-de/office/change-the-default-font-in-onenote-d6d718ef-a2ce-4a02-af43-8902239bdb80)\
@@ -33,7 +33,7 @@
 [Konvertieren einer OneNote-Tabelle in ein Excel-Arbeitsblatt](https://support.microsoft.com/de-de/office/convert-a-onenote-table-to-an-excel-worksheet-f693d0ec-aad7-4441-9596-e5e1e641935d)\
 [Arbeiten mit Notizencontainern](https://support.microsoft.com/de-de/office/work-with-note-containers-2826d317-b67c-40cb-a6b7-1fdf58e4acbe)
 
-# Inhalte einfÃ¼gen
+## Inhalte einfügen
 [Einfügen einer Tabelle](https://support.microsoft.com/de-de/office/insert-a-table-aee415ae-8090-4e5d-9c51-346e4e6d9d43)\
 [Einfügen eines Bilds auf einer Seite](https://support.microsoft.com/de-de/office/insert-a-picture-on-a-page-aa8da3cc-c0fa-485b-987c-53714a48c41f)\
 [Einfügen eines Bildschirmausschnitts auf einer Seite](https://support.microsoft.com/de-de/office/insert-a-screen-clipping-on-a-page-e12e1d20-e54b-466b-a156-123643414c47)\
@@ -44,7 +44,7 @@
 [Lösen Sie mathematische Formeln mithilfe des Gleichung-Assistenten in OneNote](https://support.microsoft.com/de-de/office/solve-math-equations-with-math-assistant-in-onenote-1b37bb8d-ecd1-40d7-8d0f-5e6e46547441)\
 [Einfügen des aktuellen Datums und der Uhrzeit auf einer Seite](https://support.microsoft.com/de-de/office/insert-the-current-date-and-time-on-a-page-786d1d74-fb43-43c2-8ccd-5cf7cdab8141)
 
-# Zeichnen
+## Zeichnen
 [Zeichnen und Skizzieren von Notizen in OneNote](https://support.microsoft.com/de-de/office/draw-and-sketch-notes-in-onenote-e34b425a-9431-4b73-b52d-63c44a67f67a)\
 [Ihre Notizen formatieren](https://support.microsoft.com/de-de/office/style-your-notes-240b3a6c-a194-4a14-917f-6a1a9515e8ae)\
 [Konvertieren der Freihandeingabe in Text, Form und mathematische Formeln](https://support.microsoft.com/de-de/office/convert-your-ink-to-text-shape-and-math-equations-eb566ef7-4d26-47df-96cc-cf22530cc9df)\
@@ -57,7 +57,7 @@
 [Zuschneiden eines Bilds in OneNote für Windows](https://support.microsoft.com/de-de/office/crop-a-picture-in-onenote-for-windows-04b5fd34-534c-47be-9136-000799271e58)\
 [Gruppieren von Bildern auf einer Seite in OneNote für Windows](https://support.microsoft.com/de-de/office/group-pictures-together-on-a-page-in-onenote-for-windows-7391dcc8-46ac-44b8-b260-8120c877f158)
 
-# Share and Sync
+## Teilen und Synchronisieren
 [Freigeben eines OneNote-Notizbuchs](https://support.microsoft.com/de-de/office/how-to-share-a-onenote-notebook-d4a74a14-44a3-411e-8fb5-06e73ddf047f)\
 [Aufheben der Freigabe eines Notizbuchs](https://support.microsoft.com/de-de/office/stop-sharing-a-notebook-97a7a964-c822-4c11-93f8-0e9bc572c9ef)\
 [Aufheben der Freigabe eines Notizbuchs](https://support.microsoft.com/de-de/office/stop-sharing-a-notebook-97a7a964-c822-4c11-93f8-0e9bc572c9ef)\
