@@ -1,7 +1,7 @@
 # Shifts - English
 
 # Getting started
-[Get started in Shifts](https://support.microsoft.com/en-us/office/get-started-in-shifts-5f3e30d8-1821-4904-be26-c3cd25a497d6)\
+[Get started in Shifts](https://support.microsoft.com/en-us/office/get-started-in-shifts-5f3e30d8-1821-4904-be26-c3cd25a497d6)
 
 # Creating shifts
 [Create a team schedule in Shifts](https://support.microsoft.com/en-us/office/create-a-team-schedule-in-shifts-b3d3e7db-3c0e-4545-84dc-c5379c977ed0)\
