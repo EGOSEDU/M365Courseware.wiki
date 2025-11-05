@@ -1,4 +1,4 @@
-#Whiteboard - Italiano
+# Whiteboard - Italiano
 
 ## Getting started
 [Introduzione a Microsoft Whiteboard](https://support.microsoft.com/it-it/office/get-started-with-microsoft-whiteboard-ca30a41c-a497-45b9-b7e5-98d0ea592bf1)\
