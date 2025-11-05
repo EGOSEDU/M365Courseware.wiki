@@ -11,12 +11,12 @@
 [Introduzione a Microsoft.com](https://support.microsoft.com/it-it/office/get-started-at-microsoft-com-0ee6e830-b36b-417f-801c-0ab4069c86da)\
 [Lavora dovunque vuoi](https://support.microsoft.com/it-it/office/work-where-you-want-b670f6e8-182f-4493-bf46-075d81e61728)
 
-# Erstellen und Speichern
+# Crea e salva
 [Salvare i file nel cloud](https://support.microsoft.com/it-it/office/save-files-to-the-cloud-2b46d39f-84e9-496b-be5d-82301a176e2c)\
 [Uso delle app desktop](https://support.microsoft.com/it-it/office/using-the-desktop-apps-16ccf5c7-7bba-4c8b-a712-45698b761fa8)\
 [Lavorare sul web](https://support.microsoft.com/it-it/office/work-on-the-web-4e035176-eec1-400c-a10e-d6605cb873b6)
 
-# Zusammenarbeit
+# Collaborare
 [Condividere file in Microsoft 365](https://support.microsoft.com/it-it/office/share-files-in-microsoft-365-8f63c80b-9e19-4cd3-ba5b-dc94089459ce)\
 [Creazione condivisa](https://support.microsoft.com/it-it/office/co-author-75d50118-a87a-423f-99f1-428199907c72)\
 [Usa le @menzioni nei commenti](https://support.microsoft.com/it-it/office/use-mentions-in-comments-f17b891a-4fc9-46d6-8581-6a2b3b0ae0ae)\
@@ -30,7 +30,7 @@
 [Effettuare chiamate](https://support.microsoft.com/it-it/office/make-calls-d635c986-489f-48d9-9e52-cea8a38a255c)\
 [Partecipare a una riunione di Teams](https://support.microsoft.com/it-it/office/join-a-teams-meeting-b6caa0d4-eecb-4aa0-bc75-c05f4cd907b2)
 
-# Arbeiten im Team
+# Lavorare in squadra
 [Creare e organizzare team](https://support.microsoft.com/it-it/office/create-and-organize-teams-ea9aa9c2-ae29-44ca-b838-4424b4daa44d)\
 [Ottimizzare le conversazioni del team](https://support.microsoft.com/it-it/office/optimize-team-conversations-5c7a70e0-4635-4060-82b8-f832943d20e5)\
 [Collaborare con Microsoft Teams](https://support.microsoft.com/it-it/office/work-together-in-microsoft-teams-8066077a-e2a7-45b7-a8d1-adfd0a944b67)\
@@ -41,7 +41,7 @@
 [Usare il nuovo Microsoft Edge](https://support.microsoft.com/it-it/office/use-the-new-microsoft-edge-137b7db2-9320-4e73-92b3-8da280f3b7ec)\
 [Microsoft Search in Bing](https://support.microsoft.com/it-it/office/microsoft-search-in-bing-c49752ef-d00c-4e35-9f8b-840222d55cc0)
 
-# Von Ã¼berall Arbeiten
+# Lavorare da qualsiasi luogo
 [App OneDrive per dispositivi mobili](https://support.microsoft.com/it-it/office/onedrive-mobile-app-26669556-00a4-4e02-a42d-f6ea01452a06)\
 [App per dispositivi mobili Outlook](https://support.microsoft.com/it-it/office/outlook-mobile-app-49a81f33-38ce-4097-864c-883f5f1031a4)
 
