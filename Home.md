@@ -77,3 +77,11 @@
 [Grundlagen](Shifts-DE)
 [Introduzione](Shifts-IT)
 [Introduction](Shifts-EN)
+
+<img src="/EGOSEDU/M365Courseware/blob/main/m365.svg" width="80" align="right">
+<br/>
+
+# Forms
+[Grundlagen](Forms-DE)
+[Introduzione](Forms-IT)
+[Introduction](Forms-EN)
