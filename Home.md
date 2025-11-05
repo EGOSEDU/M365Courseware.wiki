@@ -22,6 +22,9 @@
 [Introduzione](Planner-GL-IT)
 [Introduction](Planner-GL-EN)
 
+<img src="/EGOSEDU/M365Courseware/blob/main/m365-onedrive.svg" width="80" align="right">
+<br/>
+
 # Onedrive
 [Grundlagen](OneDrive-GL-DE)
 [Introduzione](OneDrive-GL-IT)
@@ -51,10 +54,16 @@
 [Introduzione](Loop-GL-IT)
 [Introduction](Loop-GL-EN)
 
+<img src="/EGOSEDU/M365Courseware/blob/main/m365-whiteboard.svg" width="80" align="right">
+<br/>
+
 # Whiteboard
 [Grundlagen](Whiteboard-DE)
 [Introduzione](Whiteboard-IT)
 [Introduction](Whiteboard-EN)
+
+<img src="/EGOSEDU/M365Courseware/blob/main/m365-bookings.svg" width="80" align="right">
+<br/>
 
 # Bookings
 [Grundlagen](Bookings-DE)
