@@ -54,7 +54,7 @@
 [Use mouse, keyboard, and pen in Whiteboard](https://support.microsoft.com/en-us/office/use-mouse-keyboard-and-pen-in-whiteboard-4aa554cc-cf79-45a7-9172-e29eba6e5c83)\
 [Whiteboard Create panel](https://support.microsoft.com/en-us/office/whiteboard-create-panel-3dd4a6f4-a8ea-4bea-9a1a-d89497ed2cc6)\
 [Whiteboard Context Menu](https://support.microsoft.com/en-us/office/whiteboard-context-menu-72dba47f-ded0-4b45-8fec-7c5e888eebc9)\
-[Whiteboard Settings menu](https://support.microsoft.com/en-us/office/whiteboard-settings-menu-f9c4e2c9-ff86-4ca5-b2c6-6d4175d709c8)\
+[Whiteboard Settings menu](https://support.microsoft.com/en-us/office/whiteboard-settings-menu-f9c4e2c9-ff86-4ca5-b2c6-6d4175d709c8)
 
 ## Whiteboard in Teams
 [Use Whiteboard in a Teams meeting](https://support.microsoft.com/en-us/office/use-whiteboard-in-a-teams-meeting-26f87802-b37f-4af0-806d-af79fbfb8ae6)\
