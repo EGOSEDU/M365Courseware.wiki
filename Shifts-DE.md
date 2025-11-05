@@ -1,4 +1,4 @@
-# Shifts - Deutsch
+# Schichten - Schichtplanung - Deutsch
 
 # Getting started
 [Erste Schritte mit Schichten](https://support.microsoft.com/de-de/office/get-started-in-shifts-5f3e30d8-1821-4904-be26-c3cd25a497d6)
