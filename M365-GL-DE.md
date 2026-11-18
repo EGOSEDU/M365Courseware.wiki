@@ -1,4 +1,7 @@
 # Microsoft 365 - Deutsch
+# Hilfe und Lernen
+[Einstiegspunkt zu Hilfe-Artikeln](https://support.microsoft.com/de-de/microsoft-365/?culture=en-us&country=us)
+
 # Quick Start
 [Was ist Microsoft 365 für Unternehmen?](https://learn.microsoft.com/de-de/microsoft-365/business-premium/?view=o365-worldwide)\
 [Erstellen in Microsoft 365 For Business](https://learn.microsoft.com/de-de/training/modules/copilot-office-applications/)\
