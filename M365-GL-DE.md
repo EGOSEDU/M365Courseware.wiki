@@ -20,7 +20,7 @@
 
 # Zusammenarbeit
 [Teilen von Dateien in Microsoft 365](https://support.microsoft.com/de-de/onedrive/collaborate-in-microsoft-onedrive-sharing-editing-and-managing-files)\
-[Mitautor](https://learn.microsoft.com/de-de/office365/customlearning/ditl_collab)\
+[Arbeiten mit Kollegen](https://learn.microsoft.com/de-de/office365/customlearning/ditl_collab)\
 [Verwenden Sie @Erwähnungen in Kommentaren](https://learn.microsoft.com/de-de/sharepoint/intro-to-file-collaboration)\
 [Nachverfolgung](https://learn.microsoft.com/de-de/training/modules/collaborate-teams-channels-microsoft-teams/)
 
