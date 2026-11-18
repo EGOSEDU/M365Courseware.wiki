@@ -52,7 +52,6 @@
 [Zugreifen auf Ihre Dateien auf jedem Gerät](https://learn.microsoft.com/de-de/sharepoint/onedrive-overview)\
 [Zeit sparen](https://learn.microsoft.com/de-de/training/paths/microsoft-productivity-accreditation-2026/)\
 [Drücken Sie sich mit Freihandschrift frei aus](https://learn.microsoft.com/de-de/training/modules/erste-schritte-mit-onenote-de/)\
-Erwecken Sie Ihre Arbeit mit 3D zum Leben – *(kein passender Inhalt auf Microsoft Learn)*\
 [Ihre Arbeit und Ihren PC barrierefrei machen](https://learn.microsoft.com/de-de/training/modules/accessibility-build-foundation-inclusive-learning/)\
 
 # OneNote
